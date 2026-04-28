@@ -1,0 +1,7 @@
+[
+  {"nombre":"Leche","precio":1000,"stock":10},
+  {"nombre":"Arroz","precio":800,"stock":8},
+  {"nombre":"Fideos","precio":700,"stock":6},
+  {"nombre":"Galletitas","precio":900,"stock":5},
+  {"nombre":"Aceite","precio":2000,"stock":4}
+]
